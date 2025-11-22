@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Monisha S - Portfolio</title>
+
+  <style>
+    :root{
+      --bg:#f5f5f5;
+      --accent:#007bff;
+      --dark:#111;
+      --max-width:1100px;
+      --container-padding:20px;
+      font-family: Inter, Arial, sans-serif;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+
+    body{
+      background:var(--bg);
+      color:#222;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+
+    .wrap{
+      max-width:var(--max-width);
+      margin:0 auto;
+      padding:0 var(--container-padding);
+    }
+
+    header{
+      background:var(--dark);
+      color:#fff;
+      padding:14px 0;
+    }
+
+    header .wrap{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+    }
+
+    header h1{
+      font-size:20px;
+      letter-spacing:1px;
+      font-weight:700;
+    }
+
+    nav a{
+      color:#fff;
+      margin-left:18px;
+      text-decoration:none;
+      font-size:15px;
+      opacity:0.95;
+    }
+
+    /* HERO */
+    .hero{
+      background-image: url('https://cdn1.iconfinder.com/data/icons/avatars-1-5/136/60-512.png');
+      background-repeat: no-repeat;
+      background-position: right center;
+      background-size: 28%;
+      position:relative;
+      min-height:58vh;
+      display:flex;
+      align-items:center;
+    }
+
+    .hero::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background: linear-gradient(90deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.25) 45%, rgba(0,0,0,0) 100%);
+      pointer-events:none;
+    }
+
+    .hero .hero-content{
+      position:relative;
+      color:#fff;
+      padding:48px 20px;
+      max-width:640px;
+    }
+
+    .hero h2{
+      font-size:46px;
+      margin-bottom:12px;
+      letter-spacing:0.5px;
+      line-height:1.05;
+    }
+
+    .hero p{
+      font-size:18px;
+      margin-bottom:18px;
+      max-width:46ch;
+      opacity:0.95;
+    }
+
+    .btn{
+      display:inline-block;
+      background:var(--accent);
+      color:#fff;
+      padding:11px 18px;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:600;
+    }
+
+    /* ABOUT */
+    .about{
+      background:#fff;
+      padding:48px 0;
+      display:flex;
+      gap:28px;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    .about .photo{
+      flex:0 0 280px;
+      width:280px;
+      height:280px;
+      border-radius:14px;
+      overflow:hidden;
+      box-shadow:0 8px 20px rgba(0,0,0,0.08);
+      background:linear-gradient(180deg,#fff,#f3f6ff);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .about .photo img{
+      width:86%;
+      height:auto;
+      border-radius:8px;
+    }
+
+    .about .about-text{
+      flex:1 1 320px;
+    }
+
+    .about h2{
+      font-size:28px;
+      margin-bottom:10px;
+    }
+
+    .about p{
+      font-size:16px;
+      color:#333;
+      line-height:1.6;
+    }
+
+    /* SKILLS – WHITE BOX STYLE */
+    .skills{
+      padding:44px 0;
+      background:#fafafa;
+    }
+
+    .skills h2{
+      font-size:26px;
+      margin-bottom:18px;
+      font-weight:700;
+    }
+
+    .skill-box{
+      display:inline-block;
+      background:#ffffff;
+      padding:14px 35px;
+      border-radius:10px;
+      box-shadow:0 2px 6px rgba(0,0,0,0.08);
+      margin:10px;
+      font-weight:600;
+      font-size:15px;
+      border:1px solid #eee;
+    }
+
+    /* PROJECTS */
+    .projects{
+      padding:44px 0;
+      background:#fff;
+    }
+
+    .projects h2{
+      font-size:26px;
+      margin-bottom:16px;
+    }
+
+    .project-card{
+      background:#f6f7fb;
+      padding:18px;
+      margin-bottom:14px;
+      border-radius:10px;
+    }
+
+    .project-card h3{
+      margin-bottom:6px;
+      font-size:18px;
+    }
+
+    .project-card a{
+      color:var(--accent);
+      text-decoration:none;
+      font-weight:600;
+    }
+
+    footer{
+      background:var(--dark);
+      color:#fff;
+      text-align:center;
+      padding:18px 0;
+      margin-top:28px;
+    }
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{background-size:38%}
+      .hero h2{font-size:36px}
+      .about{padding:28px 0}
+      .about .photo{width:180px;height:180px;flex:0 0 180px}
+    }
+
+    @media (max-width:600px){
+      header .wrap{flex-direction:column;gap:10px;align-items:flex-start}
+      nav a{margin-left:10px;font-size:14px}
+      .hero{background-size:22%; background-position:top right;}
+      .hero{min-height:56vh;padding-top:20px;padding-bottom:20px}
+      .hero h2{font-size:30px}
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="wrap">
+      <h1>MS Portfolio</h1>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap hero-content">
+      <h2>Monisha S</h2>
+      <p>Passionate Web Developer crafting clean, modern and high-quality websites for real-world needs.</p>
+      <a class="btn" href="https://gold-lacey-94.tiiny.site" target="_blank">View Resume</a>
+    </div>
+  </section>
+
+  <section class="about wrap" id="about">
+    <div class="photo">
+      <img src="https://cdn1.iconfinder.com/data/icons/avatars-1-5/136/60-512.png" alt="">
+    </div>
+
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>I am Monisha S, an aspiring IT and Web Development professional skilled in building user-friendly,
+         responsive, and visually appealing websites.</p>
+    </div>
+  </section>
+
+  <section class="skills wrap" id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skill-box">HTML</div>
+    <div class="skill-box">CSS</div>
+    <div class="skill-box">JavaScript</div>
+    <div class="skill-box">Responsive Web Design</div>
+  </section>
+
+  <section class="projects wrap" id="projects">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+      <h3>Personal Portfolio</h3>
+      <p>Fully responsive portfolio website built with HTML & CSS.</p>
+      <a href="https://github.com/monisha20070711-arch/Monisha/blob/main/MONISHA%20WEB%20DEVELOPEMENT%20PORTFOLIO.pptx" target="_blank">
+        Project Link
+      </a>
+    </div>
+
+    <div class="project-card">
+      <h3>Landing Page UI</h3>
+      <p>Clean modern landing page for a tech service website.</p>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>Contact Me: monisha@example.com | +91 98765 43210</p>
+    <p>© 2025 Monisha S | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
